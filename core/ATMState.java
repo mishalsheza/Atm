@@ -1,0 +1,5 @@
+package core;
+
+public enum ATMState {
+    IDLE, AUTHENTICATED, TRANSACTION_SELECTION, PROCESSING
+}
